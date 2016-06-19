@@ -5,11 +5,11 @@ Hostel Management System is an application software which aims at the computeriz
 As the working of any hostel is almost same, I’ve chosen our very own “Banda Singh Bahadur Boys Hostel” to present the software and its design. 
 Without computers, everything goes on registers causing a lot of paper work with very less efficiency, which is where this software can dramatically improve the overall management.
 My purpose in developing this application was to provide a very simple interface to the requirement that will be easy to navigate and operate, proper record keeping and reporting, and an application that can be implemented on desktop or client/server architecture i.e. providing with the following features:
-•	* Highly user-friendly
-•	Cross-platform
-•	Easy-to-use
-•	Tested system to track unnoticed error
-•	Data entry restricted to valid domains (to avoid errors)
+* Highly user-friendly
+* Cross-platform
+* Easy-to-use
+* Tested system to track unnoticed error
+* Data entry restricted to valid domains (to avoid errors)
 
 
 
