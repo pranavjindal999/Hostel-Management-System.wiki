@@ -5,7 +5,7 @@ Hostel Management System is an application software which aims at the computeriz
 As the working of any hostel is almost same, I’ve chosen our very own “Banda Singh Bahadur Boys Hostel” to present the software and its design. 
 Without computers, everything goes on registers causing a lot of paper work with very less efficiency, which is where this software can dramatically improve the overall management.
 My purpose in developing this application was to provide a very simple interface to the requirement that will be easy to navigate and operate, proper record keeping and reporting, and an application that can be implemented on desktop or client/server architecture i.e. providing with the following features:
-•	Highly user-friendly
+•	* Highly user-friendly
 •	Cross-platform
 •	Easy-to-use
 •	Tested system to track unnoticed error
@@ -19,25 +19,25 @@ As described in previous section, there are mainly two types of users, the first
 Hostel Accountant
 This user account is meant for the head clerk who maintains the complete database of students, maintains the room allotments and the payment of bills.
 The privileges allowed to the head clerk/hostel accountant are:
-•	Allot a new room
-•	Empty an allotted room
-•	Swap rooms between students
-•	Shift student to empty room
-•	Make an adjustment
-•	View or Update Details of student
-•	Receive payments of Mess Bill
-•	Change Password
-•	View Activity Log
-•	Search through complete database
+* Allot a new room
+* Empty an allotted room
+* Swap rooms between students
+* Shift student to empty room
+* Make an adjustment
+* View or Update Details of student
+* Receive payments of Mess Bill
+* Change Password
+* View Activity Log
+* Search through complete database
 
 Mess Accountants
 There are mess accountants for each block of the hostel. These users are meant for the mess accountants who keep the record of mess charges for each room number.
 The activities the mess accountant can do:
-•	Search through complete database
-•	Add amount to account
-•	Subtract amount from account
-•	Change Password
-•	View Activity Log
+* Search through complete database
+* Add amount to account
+* Subtract amount from account
+* Change Password
+* View Activity Log
 
 These users have been explained in detail further in the report, about their privileges activities and over all functions. 
 Privileges of Hostel Accountant
